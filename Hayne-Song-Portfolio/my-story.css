@@ -1,0 +1,54 @@
+.personal-page { --story-soft: #f3f2ef; --story-rule: #dedbd5; }
+.personal-page .reading-progress { background: #5d5b58; }
+.story-opening, .story-pair, .story-education {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(1.75rem, 9vw, 7rem);
+}
+.story-opening { padding-block: clamp(3.25rem, 9vw, 7.5rem); }
+.story-opening h1 { font-size: clamp(2.35rem, 4.4vw, 3.65rem); }
+.story-opening p, .story-section p { max-width: 42ch; }
+.story-deck { font-size: clamp(1.05rem, 1.8vw, 1.35rem); line-height: 1.45; margin: 1rem 0; }
+.story-section { border-top: 1px solid var(--story-rule); padding-block: clamp(2.75rem, 7vw, 6rem); }
+.story-section h2, .story-life h2 { font-size: clamp(1.35rem, 2.5vw, 1.9rem); }
+.story-section p + p { margin-top: 1rem; }
+.story-pair h2 { margin-bottom: .8rem; }
+.story-photo { width: 100%; max-width: 27rem; }
+.story-photo-portrait { width: min(100%, 22rem); justify-self: center; }
+.story-photo-placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: .8rem;
+  border: 1px solid var(--story-rule);
+  color: var(--soft-ink);
+  background: var(--story-soft);
+  text-align: center;
+  font-size: .9rem;
+}
+.story-photo-portrait .story-photo-placeholder { aspect-ratio: 4 / 5; }
+.story-photo img, .story-moment img { width: 100%; height: auto; }
+.story-life { border-top: 1px solid var(--story-rule); padding-block: clamp(3.25rem, 8vw, 7rem); }
+.story-life h2 { max-width: 16ch; }
+.story-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(1.4rem, 4vw, 3rem) clamp(.75rem, 3vw, 2rem);
+  margin-top: 2.25rem;
+}
+.story-moment { grid-column: span 2; }
+.story-moment:first-child, .story-moment:nth-child(2) { grid-column: span 3; }
+.story-moment:nth-child(2) { margin-top: clamp(0rem, 5vw, 4rem); }
+.story-moment figcaption { color: var(--ink); font-weight: 650; margin-top: .6rem; }
+@media (max-width: 670px) {
+  .story-opening, .story-pair, .story-education { grid-template-columns: 1fr; }
+  .story-photo-portrait { justify-self: start; }
+  .story-pair:not(.story-camp) .story-photo { grid-row: 2; }
+  .story-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .story-moment, .story-moment:nth-child(2) { grid-column: auto; margin-top: 0; }
+  .story-moment:first-child { grid-column: 1 / -1; }
+}
+
+.story-moment figcaption span { display: block; margin-top: .2rem; color: var(--soft-ink); font-weight: 400; }

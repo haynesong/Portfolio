@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NOD, a team concept pitch for a wearable naloxone delivery device.">
+  <title>NOD | Hayne Song</title>
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="medclip.css">
+  <link rel="stylesheet" href="nod.css">
+  <script src="medclip.js" defer></script>
+</head>
+<body id="top" class="nod-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap header">
+    <a class="brand" href="index.html">Hayne Song</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#work">Work</a>
+      <a href="my-story.html">My Story</a>
+    </nav>
+  </header>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="wrap case-intro" aria-labelledby="case-title">
+      <div>
+        <p class="case-context">WashU · MEC 5630 · Fall 2025</p>
+        <h1 id="case-title">NOD</h1>
+        <p class="case-deck">Naloxone-on-Demand</p>
+        <p class="nod-result"><strong>Second place in the class pitch competition</strong></p>
+        <p>Our five-person team had a class assignment to solve a healthcare problem. One of my teammates, an EMT, wanted to focus on opioid overdose. When we started talking about what happens if no one else is there to help, I thought about the insulin pump I wear. Could a device someone already had on them make a difference in that moment?</p>
+        <a class="case-jump" href="#concept">See the concept</a>
+        <a class="case-jump nod-secondary-link" href="#adoption">Explore adoption and access</a>
+      </div>
+      <figure class="case-cover">
+        <img src="nod-assets/pod.webp" width="760" height="696" alt="Concept rendering of a small white NOD pod on an adhesive patch">
+        <figcaption>Device concept render from our team pitch</figcaption>
+      </figure>
+    </section>
+
+    <section class="case-section" aria-labelledby="perspective-title">
+      <div class="wrap case-split" data-reveal>
+        <div>
+          <p class="case-context">My perspective</p>
+          <h2 id="perspective-title">The idea started with my insulin pump</h2>
+        </div>
+        <div>
+          <p>I use an Omnipod and a continuous glucose monitor to manage my diabetes. Wearing them has made me pay attention to small things, like how the adhesive feels on my skin and whether I can move around without thinking about the device.</p>
+          <p>That was the perspective I brought to the team. We used my pump as a reference for the shape of NOD, a small pod that sticks to the skin. It also gave me a question I kept coming back to: would someone want to wear this on an ordinary day?</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section" id="research" aria-labelledby="research-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">Research</p>
+          <h2 id="research-title">Research on overdose detection</h2>
+        </div>
+        <div>
+          <p>My pump gave us a starting point for the form. To figure out what the pod might actually do, we spent much of the project reading scientific literature on opioid overdose detection, including a review of technologies for people who overdose while alone and a study of a shoulder-worn sensor prototype.</p>
+          <p>That research helped us sketch how NOD might detect a possible overdose and check in with the wearer. It also gave us questions to carry forward, like how it would handle a false alarm and what the wearer would experience when it went off.</p>
+        </div>
+      </div>
+      <details class="nod-research-notes" data-reveal>
+        <summary>See the first page of our early notes</summary>
+        <figure>
+          <a href="nod-assets/research-notes.webp" aria-label="Open a larger view of the first page of our early notes">
+            <img src="nod-assets/research-notes.webp" width="978" height="1265" loading="lazy" alt="First page of our early NOD notes outlining the problem, existing approaches, and initial ideas for a wearable inspired by an insulin pump">
+          </a>
+          <figcaption>This was a working draft. Some estimates and design assumptions changed as we developed the pitch, including how often the pod would be replaced.</figcaption>
+        </figure>
+      </details>
+    </section>
+
+    <section class="wrap case-section" id="concept" aria-labelledby="concept-title">
+      <div class="case-split nod-concept" data-reveal>
+        <div>
+          <p class="case-context">The concept</p>
+          <h2 id="concept-title">The NOD prototype concept</h2>
+          <p>We proposed an adhesive pod that could recognize signs of a possible opioid overdose, alert the wearer, and deliver naloxone if they couldn’t respond. The pitch also explored how it might notify a support contact and share information with responders.</p>
+        </div>
+        <figure>
+          <img src="nod-assets/on-body.webp" width="760" height="747" loading="lazy" alt="Concept illustration of the NOD pod worn on an upper arm">
+          <figcaption>On-body concept illustration from our team pitch</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap case-section nod-functions" aria-labelledby="functions-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">Proposed functions</p>
+          <h2 id="functions-title">How the check-in would work</h2>
+        </div>
+        <p>Once we had a form in mind, we had to think through what the wearer would experience. We built the concept around a check-in that would give them a chance to respond.</p>
+      </div>
+      <div class="nod-diagram" data-reveal>
+        <figure class="nod-diagram-product">
+          <img src="nod-assets/pod.webp" width="760" height="696" loading="lazy" alt="White NOD pod mounted on a rounded adhesive patch">
+          <figcaption>Adhesive pod · Concept rendering</figcaption>
+        </figure>
+        <div class="nod-flow">
+          <ol class="nod-flow-start">
+            <li><h3>Monitor</h3><p>The wearable would monitor for signs of a possible overdose.</p></li>
+            <li><h3>Check in</h3><p>If it flagged a possible overdose, the pod would sound and vibrate to prompt a response.</p></li>
+          </ol>
+          <div class="nod-branches">
+            <div>
+              <h3>Wearer responds</h3>
+              <p>The wearer could confirm they’re okay and dismiss the alert.</p>
+            </div>
+            <div>
+              <h3>No response and signs persist</h3>
+              <p>The proposed response was to deliver naloxone, alert a support contact, and record when the dose was given for responders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section nod-adoption" id="adoption" aria-labelledby="adoption-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <h2 id="adoption-title">Would someone choose to wear it?</h2>
+        </div>
+        <div>
+          <p>I wear my insulin pod because I need it, so I wondered what would make someone choose to wear NOD. We imagined a clinician prescribing it for people at high risk of overdose during recovery, including those who had recently survived an overdose. Concern about another overdose and encouragement from loved ones might make wearing it feel worthwhile.</p>
+          <p>We proposed about 90 days of use, with a fresh pod every two weeks. That gave people a defined period of use and balanced battery life and adhesive wear with the hassle of frequent swaps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section case-close" aria-label="Reflection">
+      <div class="wrap" data-reveal>
+        <p class="nod-reflection">My pump gave me a place to start. The question I’d take into the next round is whether people would feel comfortable wearing NOD and what they’d want it to do when an alert goes off. I’d want to hear that from the people we designed it for.</p>
+        <a class="case-jump" href="index.html#work">Back to selected work</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><span>Hayne Song</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

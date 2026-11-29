@@ -1,0 +1,70 @@
+.apex-page { --case-paper: #f3f5f6; --case-ink: #344b58; }
+.apex-page .reading-progress { background: #5a7483; }
+.apex-page .case-cover img { width: min(100%, 18.2rem); }
+.apex-page .case-cover figcaption { text-align: center; }
+.apex-workflow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: clamp(2rem, 6vw, 4rem) 0 0;
+  padding: 0;
+  list-style-position: inside;
+}
+.apex-workflow li { border-top: 2px solid #a5b5be; padding: .85rem .15rem 0; }
+.apex-workflow li::marker { color: var(--case-ink); font-weight: 700; }
+.apex-workflow h3 { display: inline; font-size: 1.15rem; line-height: 1.4; }
+.apex-workflow p { margin-top: .45rem; color: var(--soft-ink); }
+.apex-example { margin: clamp(1.75rem, 5vw, 3rem) 0 0; }
+.apex-form-example { max-width: 46rem; }
+.apex-form-preview {
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+}
+.apex-form-preview img { width: 100%; }
+.apex-example figcaption { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; margin: 0 0 .8rem; }
+.apex-example figcaption strong { color: var(--ink); font-size: 1.12rem; }
+.apex-sheets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.apex-sheet { min-width: 0; overflow: auto; border: 1px solid #cbd6d9; border-radius: .4rem; }
+.apex-sheet h3 { padding: .75rem; background: var(--case-paper); font-size: 1rem; }
+.apex-sheet table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.apex-sheet th, .apex-sheet td { padding: .55rem .75rem; text-align: left; border: 1px solid #dce3e4; }
+.apex-sheet thead { background: #365948; color: #fff; }
+.apex-sheet p { padding: .75rem; font-size: .9rem; color: var(--soft-ink); }
+.apex-tracker table { min-width: 25rem; }
+.apex-tracker tbody tr:nth-child(2n) { background: var(--case-paper); }
+@media (max-width: 670px) {
+  .apex-workflow, .apex-sheets { grid-template-columns: 1fr; }
+}
+
+.apex-materials {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: clamp(2rem, 6vw, 4rem);
+}
+.apex-material-image {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1.1;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  background: var(--case-paper);
+}
+.apex-material-image img {
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.apex-material figcaption { display: grid; gap: .3rem; }
+.apex-material figcaption strong { color: var(--ink); }
+.apex-printed-card { grid-column: 1 / -1; }
+.apex-card-sides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.apex-card-sides img { width: 100%; border: 1px solid var(--rule); }
+.apex-card-sides span { display: block; margin-top: .35rem; color: var(--soft-ink); font-size: .88rem; }
+@media (max-width: 670px) {
+  .apex-materials, .apex-card-sides { grid-template-columns: 1fr; }
+  .apex-material-image { max-width: 19rem; }
+}

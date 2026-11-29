@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MedClip, a team UX case study by Hayne Song about making allergy medication easier to carry and find.">
+  <title>MedClip | Hayne Song</title>
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="medclip.css">
+  <script src="medclip.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap header">
+    <a class="brand" href="index.html">Hayne Song</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#work">Work</a>
+      <a href="my-story.html">My Story</a>
+    </nav>
+  </header>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <main id="main">
+    <section class="wrap case-intro" aria-labelledby="case-title">
+      <div>
+        <p class="case-context">WashU · Design 2258 · Fall 2026</p>
+        <h1 id="case-title">MedClip</h1>
+        <p class="case-deck">Do people with allergies get burned out, too?</p>
+        <p>The four of us were assigned an allergy and asked to find a problem we could solve. I thought back to what I’d learned about chronic illness burnout as a counselor at diabetes camp. I knew I was susceptible to it myself, and I wondered if people with allergies felt something similar. So we started by listening.</p>
+        <a class="case-jump" href="#research-title">Follow the process</a>
+      </div>
+      <div class="case-cover">
+        <img src="medclip-assets/logo.webp" width="320" height="286" alt="MedClip logo, a colorful case on a key ring">
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="research-title">
+      <div class="wrap case-split" data-reveal>
+        <div>
+          <p class="case-context">Research</p>
+          <h2 id="research-title">When does medication get left behind?</h2>
+        </div>
+        <div>
+          <p>Our team spoke with seven people with nut allergies and five professionals. Participants described intending to carry medication and still leaving it behind when they switched bags or went somewhere without their usual belongings.</p>
+          <p>The interviews also surfaced how tiring it can be to manage an allergy and explain it to other people. We focused on one part of that burden: making it easier to keep medication nearby when plans change.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section" id="prototype" aria-labelledby="prototype-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">Physical prototype</p>
+          <h2 id="prototype-title">The clip and AirTag prototype</h2>
+        </div>
+        <p>We 3D-printed a compact medication carrier that clips onto something you already bring along, like your keys or belt loop. We bought an AirTag and used Apple’s Find My to try out locating the physical prototype.</p>
+      </div>
+      <figure class="case-models case-diagram" data-reveal>
+        <div class="diagram-layout">
+          <button class="model-toggle" type="button" aria-label="Show or hide the open MedClip model" aria-expanded="false" aria-controls="carrier-details" aria-describedby="carrier-caption">
+            <img class="model-closed" src="medclip-assets/carrier-render.webp" width="287" height="400" loading="lazy" alt="">
+            <img class="model-open" src="medclip-assets/carrier-open.webp" width="409" height="554" loading="lazy" alt="">
+          </button>
+          <svg class="diagram-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M26 9 L60 15 M33 48 L60 45 M43 77 L60 75"/>
+            <circle cx="26" cy="9" r="1"/>
+            <circle cx="33" cy="48" r="1"/>
+            <circle cx="43" cy="77" r="1"/>
+          </svg>
+          <ul class="diagram-labels" id="carrier-details" hidden>
+            <li><strong>Key ring loop</strong><span>Clips to your keys</span></li>
+            <li><strong>Neffy holder</strong><span>Holds one nasal spray</span></li>
+            <li><strong>Pill tray</strong><span>Slides out for antihistamines</span></li>
+          </ul>
+        </div>
+        <figcaption id="carrier-caption">Hover or select the carrier to see inside. The AirTag sits on the back.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap case-section" id="screens" aria-labelledby="screens-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">App prototype</p>
+          <h2 id="screens-title">From the alert to the map</h2>
+        </div>
+        <div>
+          <p>Using Find My heavily influenced how we designed the companion app, especially how someone goes from a left-behind alert to a map and then searches nearby. We built a clickable Figma prototype so people could walk through that experience.</p>
+          <p>We ran three in-person tests of the app prototype.</p>
+          <a class="case-jump" href="https://www.figma.com/proto/P63136r8PAB6vq9rWY2L10/Final-Prototype?node-id=2335-268&amp;scaling=scale-down&amp;starting-point-node-id=2335%3A268&amp;page-id=2320%3A55">Try the Figma prototype</a>
+        </div>
+      </div>
+      <div class="case-comparison" role="group" aria-label="Key screens from the Figma prototype" data-reveal>
+        <figure>
+          <img src="medclip-assets/home.webp" width="480" height="966" loading="lazy" alt="MedClip home screen with a device status and shortcuts to find the carrier and see medication information">
+          <figcaption><strong>Home</strong><span>Check where the carrier was last seen and start a search.</span></figcaption>
+        </figure>
+        <figure>
+          <img class="lock-screen" src="medclip-assets/left-behind.webp" width="436" height="890" loading="lazy" alt="MedClip left-behind notification on a phone lock screen">
+          <figcaption><strong>Notice it’s missing</strong><span>The lock-screen notification opens the map so the user can start looking.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="medclip-assets/map.webp" width="480" height="957" loading="lazy" alt="MedClip map screen showing a walking route to the carrier">
+          <figcaption><strong>Map</strong><span>See where the carrier was last located and get directions.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="medclip-assets/nearby.webp" width="480" height="954" loading="lazy" alt="MedClip app showing the Device Nearby screen">
+          <figcaption><strong>Find it again</strong><span>The nearby screen helps guide the user back to the carrier.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    
+    <section class="case-section case-close" aria-labelledby="next-title">
+      <div class="wrap case-split" data-reveal>
+        <div>
+          <p class="case-context">Takeaway</p>
+          <h2 id="next-title">What I’d test next</h2>
+        </div>
+        <div>
+          <p>I started by asking whether allergy management could feel exhausting the way managing diabetes sometimes feels to me. The interviews helped us narrow that question to something we could design for: the moments when someone intends to bring their medication and their routine changes. Next, I’d test where people actually attach the carrier and when a reminder feels helpful.</p>
+          <a class="case-jump" href="index.html#work">Back to selected work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Hayne Song</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

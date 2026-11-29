@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Hayne Song organized the Belun sleep-ring handoff at Apex Medical Associates.">
+  <title>Belun Sleep Ring | Hayne Song</title>
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="medclip.css">
+  <link rel="stylesheet" href="apex.css">
+  <script src="medclip.js" defer></script>
+</head>
+<body id="top" class="apex-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap header">
+    <a class="brand" href="index.html">Hayne Song</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#work">Work</a>
+      <a href="my-story.html">My Story</a>
+    </nav>
+  </header>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <main id="main">
+    <section class="wrap case-intro" aria-labelledby="case-title">
+      <div>
+        <p class="case-context">Apex Medical Associates · Summer 2025</p>
+        <h1 id="case-title">Belun Sleep Ring</h1>
+        <p class="case-deck">Getting the Belun sleep ring from the front desk into patients’ hands.</p>
+        <p>When I was working at Apex, the clinic had just received its Belun rings and put me in charge of the handoff. I met with a Belun representative over Zoom to learn how the device worked. At the clinic, I paid attention to what happened each time we gave one out.</p>
+        <a class="case-jump" href="#workflow">See the workflow</a>
+      </div>
+      <figure class="case-cover">
+        <img src="apex-assets/belun-ring.png" width="291" height="248" alt="Black Belun sleep ring">
+        <figcaption>Belun sleep ring</figcaption>
+      </figure>
+    </section>
+
+    <section class="case-section" aria-labelledby="first-title">
+      <div class="wrap case-split" data-reveal>
+        <div>
+          <p class="case-context">What I saw</p>
+          <h2 id="first-title">Intake at the front desk</h2>
+        </div>
+        <div>
+          <p>We collected patient information by hand at the desk, and the line backed up. After patients received the ring, some were still confused about what to do with it.</p>
+          <p>For each new patient, we also had to enter the information into new forms and transfer it to eClinical. That meant working with the same information several times before the handoff was complete.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-section" id="workflow" aria-labelledby="workflow-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">What I changed</p>
+          <h2 id="workflow-title">From Microsoft Forms to Excel</h2>
+        </div>
+        <div>
+          <p>I made a QR code that opened a Microsoft Forms survey so patients could enter their information. Then I used formulas in Microsoft Excel to format the responses so staff could copy and paste them into the forms and eClinical.</p>
+        </div>
+      </div>
+      <ol class="apex-workflow" aria-label="Belun intake workflow" data-reveal>
+        <li><h3>Scan and submit</h3><p>A patient scans the QR code and fills out the Microsoft Forms survey.</p></li>
+        <li><h3>Format the response</h3><p>Formulas in Microsoft Excel arrange the submission for copying.</p></li>
+        <li><h3>Copy into the clinic’s tools</h3><p>Staff paste the formatted information where it’s needed.</p></li>
+      </ol>
+      <figure class="apex-example apex-form-example" data-reveal>
+        <figcaption><strong>Pre-registration form</strong><span>500+ pre-registration responses</span></figcaption>
+        <div class="apex-form-preview">
+          <img src="apex-assets/belun-form-ms.png" width="2254" height="1102" loading="lazy" alt="Blank Belun pre-registration form with fields for first name, last name, and date of birth.">
+        </div>
+      </figure>
+      <figure class="apex-example" data-reveal>
+        <figcaption><strong>From a form response to an Excel template</strong></figcaption>
+        <div class="apex-sheets">
+          <div class="apex-sheet">
+            <h3>Form Responses</h3>
+            <table aria-label="Example form response">
+              <thead><tr><th scope="col">First name</th><th scope="col">Last name</th></tr></thead>
+              <tbody><tr><td>Sample</td><td>Person</td></tr></tbody>
+            </table>
+            <p>Microsoft Forms collects the fields separately.</p>
+          </div>
+          <div class="apex-sheet">
+            <h3>Belun Template</h3>
+            <table aria-label="Example output from the Excel template">
+              <thead><tr><th scope="col">User ID</th><th scope="col">Name</th></tr></thead>
+              <tbody><tr><td>PersonSample</td><td>Person, Sample</td></tr></tbody>
+            </table>
+            <p>Excel formulas pull from the response cells and combine or rearrange them into the formats staff need.</p>
+          </div>
+        </div>
+      </figure>
+    </section>
+
+    <section class="wrap case-section" id="inventory" aria-labelledby="inventory-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">Inventory and handoffs</p>
+          <h2 id="inventory-title">Tracking rings and returns</h2>
+        </div>
+        <div>
+          <p>I 3D-printed organizer bins to keep the different ring sizes and components sorted. I also built an Excel tracker so staff could check what was available, which units were out, and what still needed attention after a ring came back.</p>
+        </div>
+      </div>
+      <figure class="apex-example" data-reveal>
+        <figcaption><strong>Belun Tracker</strong></figcaption>
+        <div class="apex-sheet apex-tracker" tabindex="0" role="region" aria-label="Example tracker entries">
+          <table>
+            <thead><tr><th scope="col">Unit</th><th scope="col">Device status</th><th scope="col">Report uploaded</th><th scope="col">Follow-up</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Demo A</th><td>Available</td><td>—</td><td>—</td></tr>
+              <tr><th scope="row">Demo B</th><td>Assigned</td><td>Pending return</td><td>—</td></tr>
+              <tr><th scope="row">Demo C</th><td>Returned</td><td>Yes</td><td>Pending</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
+    </section>
+
+    <section class="wrap case-section" id="handoff" aria-labelledby="handoff-title">
+      <div class="case-split" data-reveal>
+        <div>
+          <p class="case-context">Patient materials</p>
+          <h2 id="handoff-title">What patients took home</h2>
+        </div>
+      <div>
+        <p>Every device bag got a printed card with a QR code linking to the manual, so patients could open the instructions at home.</p>
+        <p>I pulled existing setup steps into the manual, wrote the use and responsibility agreement, and drafted an email template staff could reuse when sending instructions to patients.</p>
+      </div>
+      </div>
+      <div class="apex-materials" data-reveal>
+        <figure class="apex-material apex-printed-card">
+          <div class="apex-card-sides">
+            <div>
+              <img src="apex-assets/belun-card-front.png" width="1050" height="600" loading="lazy" alt="Front of the original Belun Ring Instructions card with a non-scannable demo graphic in place of the QR code">
+              <span>Front</span>
+            </div>
+            <div>
+              <img src="apex-assets/belun-card-back.png" width="1050" height="600" loading="lazy" alt="Back of the original printed card with contact and return details redacted">
+              <span>Back</span>
+            </div>
+          </div>
+          <figcaption><strong>Printed bag card</strong><span>The original card with a demo QR graphic.</span></figcaption>
+        </figure>
+        <figure class="apex-material">
+          <a class="apex-material-image" href="apex-assets/belun-manual.pdf" aria-label="Open the Belun patient instructions PDF">
+            <img src="apex-assets/manual-preview.webp" width="765" height="990" loading="lazy" alt="Illustrated page from the Belun manual showing the charging cradle">
+          </a>
+          <figcaption><a href="apex-assets/belun-manual.pdf"><strong>Patient instructions (PDF)</strong></a><span>Existing setup steps I collected into one guide.</span></figcaption>
+        </figure>
+        <figure class="apex-material">
+          <a class="apex-material-image" href="apex-assets/belun-agreement.pdf" aria-label="Open the blank Belun use and responsibility agreement PDF">
+            <img src="apex-assets/agreement-preview.webp" width="765" height="990" loading="lazy" alt="Blank Belun Ring Use and Responsibility Contract">
+          </a>
+          <figcaption><a href="apex-assets/belun-agreement.pdf"><strong>Use and responsibility agreement (PDF)</strong></a><span>The blank agreement covering use and return expectations.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section case-close" aria-labelledby="reflection-title">
+      <div class="wrap case-split" data-reveal>
+        <div>
+          <p class="case-context">Reflection</p>
+          <h2 id="reflection-title">What I learned at the clinic</h2>
+        </div>
+        <div>
+          <p>What stood out to me was how much of the work happened around the ring. Staff needed a clear way to collect and transfer information. Patients needed to understand what to do once they left. The intake template helped with the data handoff, while the bins and tracker helped staff manage the rings themselves.</p>
+          <a class="case-jump" href="index.html#work">Back to selected work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Hayne Song</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
